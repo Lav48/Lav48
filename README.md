@@ -8,11 +8,11 @@
 
 💡 Enthusiastic about Machine Learning & Backend Development
 
-🌱 Always exploring new technologies and improving my skills
+🌱 Always exploring new technologies and drinking coffee black voffee
 
-📫 Reach me at your.email@example.com
+📫 Reach me at lmaithani04@gmail.com
 
-⚡️ Fun fact: I code faster with coffee ☕️
+⚡️ Fun fact: I am super lazy 🤓
 
 🔗 Connect with Me
 <p align="left"> <a href="YOUR_TWITTER_LINK" target="_blank"> <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/> </a> <a href="YOUR_LINKEDIN_LINK" target="_blank"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> <a href="YOUR_INSTAGRAM_LINK" target="_blank"> <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/> </a> </p>
