@@ -8,7 +8,7 @@
 
 💡 Enthusiastic about Machine Learning & Backend Development
 
-🌱 Always exploring new technologies and drinking coffee black voffee
+🌱 Always exploring new technologies and drinking black coffee
 
 📫 Reach me at lmaithani04@gmail.com
 
